@@ -1,0 +1,63 @@
+# Frontend Dependencies (Node.js/npm packages)
+# Install these packages using: npm install
+
+# Core React Framework
+react
+react-dom
+react-router-dom
+
+# HTTP Client & API
+axios
+socket.io-client
+
+# State Management
+zustand
+@tanstack/react-query
+react-hook-form
+
+# Validation
+zod
+@hookform/resolvers
+
+# UI Components & Icons
+lucide-react
+framer-motion
+recharts
+react-hot-toast
+react-dropzone
+tailwindcss-animate
+class-variance-authority
+
+# Radix UI Components
+@radix-ui/react-dialog
+@radix-ui/react-dropdown-menu
+@radix-ui/react-select
+@radix-ui/react-tabs
+@radix-ui/react-toast
+@radix-ui/react-tooltip
+@radix-ui/react-avatar
+@radix-ui/react-label
+@radix-ui/react-switch
+@radix-ui/react-progress
+@radix-ui/react-separator
+@radix-ui/react-slot
+
+# Utilities
+date-fns
+clsx
+tailwind-merge
+
+# Development Dependencies
+typescript
+@types/react
+@types/react-dom
+@typescript-eslint/eslint-plugin
+@typescript-eslint/parser
+@vitejs/plugin-react
+vite
+eslint
+eslint-plugin-react-hooks
+eslint-plugin-react-refresh
+postcss
+autoprefixer
+tailwindcss

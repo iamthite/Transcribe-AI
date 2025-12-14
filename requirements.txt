@@ -1,0 +1,133 @@
+# TranscribeFlow AI - Master Requirements File
+# Install Python packages for backend: pip install -r backend/requirements.txt
+# Install Node packages for frontend: cd frontend && npm install
+
+# ==========================================
+# BACKEND REQUIREMENTS (Python Packages)
+# ==========================================
+
+# Web Framework & Server
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+
+# Authentication & Security
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+
+# Database & ORM
+sqlalchemy
+aiomysql
+alembic
+
+# Cache & Message Queue
+redis
+celery
+flower
+
+# AI/ML Services
+openai
+anthropic
+langchain
+langchain-openai
+langchain-anthropic
+langgraph
+
+# Document Processing
+python-docx
+reportlab
+weasyprint
+python-pptx
+Pillow
+markdown2
+
+# Media Processing
+pydub
+ffmpeg-python
+moviepy
+
+# Azure Services
+azure-storage-blob
+azure-identity
+
+# Monitoring & Logging
+python-json-logger
+sentry-sdk
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+httpx
+
+
+# ==========================================
+# FRONTEND REQUIREMENTS (Node.js Packages)
+# ==========================================
+# Note: These are JavaScript/TypeScript packages
+# Install using: cd frontend && npm install
+# Or add to frontend/package.json
+
+# React Framework & Routing
+# react
+# react-dom
+# react-router-dom
+
+# HTTP & API Communication
+# axios
+# socket.io-client
+
+# State Management
+# zustand
+# @tanstack/react-query
+# react-hook-form
+
+# Form Validation
+# zod
+# @hookform/resolvers
+
+# UI Components & Icons
+# lucide-react
+# framer-motion
+# recharts
+# react-hot-toast
+# react-dropzone
+# tailwindcss-animate
+# class-variance-authority
+
+# Radix UI Components
+# @radix-ui/react-dialog
+# @radix-ui/react-dropdown-menu
+# @radix-ui/react-select
+# @radix-ui/react-tabs
+# @radix-ui/react-toast
+# @radix-ui/react-tooltip
+# @radix-ui/react-avatar
+# @radix-ui/react-label
+# @radix-ui/react-switch
+# @radix-ui/react-progress
+# @radix-ui/react-separator
+# @radix-ui/react-slot
+
+# Utilities
+# date-fns
+# clsx
+# tailwind-merge
+
+# Development & Build Tools
+# typescript
+# @types/react
+# @types/react-dom
+# @typescript-eslint/eslint-plugin
+# @typescript-eslint/parser
+# @vitejs/plugin-react
+# vite
+# eslint
+# eslint-plugin-react-hooks
+# eslint-plugin-react-refresh
+# postcss
+# autoprefixer
+# tailwindcss
